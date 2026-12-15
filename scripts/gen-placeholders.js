@@ -1,8 +1,12 @@
 /*
-  Placeholder generator for public/og.png and public/favicon.ico.
-  Pure Node (zlib built-in) — no image-lib dependency.
+  Placeholder generator for public/favicon.ico.
+  Pure Node (zlib built-in), no image-lib dependency.
   Run: node scripts/gen-placeholders.js
   Regenerate only when the design changes; outputs are committed.
+
+  public/og.png is a real 1200x630 social card, not generated here. This script
+  used to overwrite it with a flat colour on every build, which is why every
+  share rendered a blank white card. Do not add it back.
 */
 
 const fs = require("fs");
@@ -81,17 +85,11 @@ function makeIco({ size, rgb }) {
 const publicDir = path.join(__dirname, "..", "public");
 fs.mkdirSync(publicDir, { recursive: true });
 
-const cream = [0xfa, 0xfa, 0xf7];
 const ink = [0x1a, 0x1a, 0x1a];
-
-fs.writeFileSync(
-  path.join(publicDir, "og.png"),
-  makePng({ width: 1200, height: 630, rgb: cream })
-);
 
 fs.writeFileSync(
   path.join(publicDir, "favicon.ico"),
   makeIco({ size: 32, rgb: ink })
 );
 
-console.log("Wrote public/og.png and public/favicon.ico");
+console.log("Wrote public/favicon.ico");

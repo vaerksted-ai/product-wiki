@@ -1,0 +1,23 @@
+---
+permalink: /llms-full.txt
+eleventyExcludeFromCollections: true
+---
+# The Post-AI PM Playbook
+
+> A product playbook for a world where building got cheap. Written by Sebastian Krumhausen at Maskin.
+
+Source: {{ site.url }}/
+This file holds the full text of every live page on the site, in reading order. Index of pages: {{ site.url }}/llms.txt
+{% for page in collections.sitePages %}
+---
+
+## {{ page.data.title | safe }}
+
+URL: {{ site.url }}{{ page.url }}
+{% if page.data.date %}Published: {{ page.data.date | isoDate }}
+{% endif %}{% if page.data.updated %}Updated: {{ page.data.updated | isoDate }}
+{% endif %}
+{{ page.data.deck or page.data.description | safe }}
+
+{{ page.templateContent | htmlToText | safe }}
+{% endfor %}

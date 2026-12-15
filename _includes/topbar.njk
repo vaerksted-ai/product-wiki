@@ -11,7 +11,7 @@
         {% elif isLive %}
           <a class="live" href="{{ chapter.url }}">{{ chapter.data.order | pad2 }} · {{ chapter.data.title }}</a>
         {% else %}
-          <a class="pending">{{ chapter.data.order | pad2 }} · {{ chapter.data.title }} — soon</a>
+          <a class="pending">{{ chapter.data.order | pad2 }} · {{ chapter.data.title }}: soon</a>
         {% endif %}
       </li>
     {% endfor %}

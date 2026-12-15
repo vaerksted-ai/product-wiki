@@ -1,0 +1,28 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# The Post-AI PM Playbook
+
+> A product playbook for a world where building got cheap. Written by Sebastian Krumhausen at Maskin. The frame: builders are biased towards building, and post-AI the scarce skill is selling, so the PM job moves to definition at the front and review at the end.
+
+The book is a preface, six numbered chapters and a closing bridge. Each chapter states what it rules out as well as what it claims. Every page is short and reads on its own.
+
+Full text of every page in one file: {{ site.url }}/llms-full.txt
+
+## Preface
+
+{% for chapter in collections.chapters %}{% if chapter.data.kind == "preface" %}- [{{ chapter.data.title | safe }}]({{ site.url }}{{ chapter.url }}): {{ chapter.data.deck or chapter.data.description | safe }}
+{% endif %}{% endfor %}
+## Chapters
+
+{% for chapter in collections.chapters %}{% if chapter.data.status == "live" and chapter.data.kind != "preface" and chapter.data.kind != "bridge" %}- [{{ chapter.data.title | safe }}]({{ site.url }}{{ chapter.url }}): {{ chapter.data.deck or chapter.data.description | safe }}
+{% endif %}{% endfor %}
+## Maskin
+
+{% for page in collections.all %}{% if page.data.kind == "bridge" %}- [{{ page.data.title | safe }}]({{ site.url }}{{ page.url }}): {{ page.data.deck or page.data.description | safe }}
+{% endif %}{% endfor %}
+## Start here
+
+- [The Post-AI PM Playbook]({{ site.url }}/): The landing page, with the thesis and a one-paragraph summary of every chapter.
+- [How to start]({{ site.url }}/next/): The first move is one bet, run the whole way through. The rest is the leader's job.

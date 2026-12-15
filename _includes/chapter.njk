@@ -18,8 +18,11 @@ layout: base.njk
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": title,
+  "description": description or deck,
+  "image": [site.url + site.ogImage],
   "author": { "@type": "Person", "name": site.author },
   "datePublished": (date | isoDate) or "",
+  "dateModified": (updated | isoDate) or (date | isoDate) or "",
   "mainEntityOfPage": (site.url + page.url)
 } %}
 <script type="application/ld+json">{{ jsonPayload | dump | safe }}</script>

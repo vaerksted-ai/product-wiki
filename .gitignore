@@ -4,5 +4,8 @@ _site/
 .DS_Store
 
 # Generated at build time by scripts/gen-placeholders.js
-public/og.png
 public/favicon.ico
+
+# public/og.png is a real 1200x630 social card and must be committed.
+# It used to be ignored and regenerated as a flat colour, which is why every
+# share rendered a blank white card.

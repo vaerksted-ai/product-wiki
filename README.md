@@ -35,6 +35,9 @@ content/
   index.md              → /                 (landing)
   next.md               → /next/            (closing)
   404.md                → /404.html
+  sitemap.njk           → /sitemap.xml      (generated from collections)
+  llms.txt.njk          → /llms.txt         (agent index of every live page)
+  llms-full.txt.njk     → /llms-full.txt    (full text of every live page)
   chapters/
     sell-before-you-build.md
     two-moments-one-background.md
@@ -58,7 +61,7 @@ _includes/
 public/
   styles.css            (all design tokens + all rules — the only place hex colors live)
   favicon.ico
-  og.png                (1200×630 placeholder — replace with a real design)
+  og.png                (real 1200×630 social card; every page shares it)
 _headers                (Cloudflare Pages cache rules)
 _data/
   site.js               (title, url, author, PostHog config)
