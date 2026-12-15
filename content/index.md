@@ -3,7 +3,7 @@ layout: landing.njk
 title: The Post-AI PM Playbook
 description: A product playbook for a world where building got cheap. Written by Sebastian Krumhausen.
 hero: A product playbook for a world where building got cheap.
-thesis: Builders are biased towards building. The post-AI PM discipline is selling before building — and cutting everything between definition and review.
+thesis: Builders are biased towards building. The post-AI PM discipline is selling before building, and cutting everything between definition and review.
 ogType: website
 permalink: /
 status: validated
@@ -40,7 +40,7 @@ Before the six chapters, one rule.
 
 **No proof of demand, no open bet.**
 
-Proof of demand is three things, not one. A named buyer — a specific person or segment, not a persona. A testable close condition — a specific thing they will do when given a specific offer. Evidence you can point at that says: this specific person, or this specific segment, will do this specific thing when we give them this specific offer.
+Proof of demand is three things, not one. A named buyer: a specific person or segment, not a persona. A testable close condition: a specific thing they will do when given a specific offer. Evidence you can point at that says: this specific person, or this specific segment, will do this specific thing when we give them this specific offer.
 
 A bet without proof of demand is a hobby with a Jira board. In the old world, that hobby was expensive and slow, so you could catch it in review. In the new world, it is cheap and fast, so you have to catch it at the gate. The gate is proof of demand.
 
@@ -52,17 +52,17 @@ Anti-vanity by construction. Not anti-vanity by review.
 
 ## What the six chapters do
 
-**Chapter 1 — You can only sell what you understand.** Selling is the scarce skill now, and you can only sell what you actually understand: the customer, the pain, and what they would pay to make the pain stop. The centre of gravity of the PM job moves outward. Inward coordination shrinks. The three risks — desirability, viability, feasibility — stay; the discipline for shrinking each one moves from politics to evidence.
+**Chapter 1: You can only sell what you understand.** Selling is the scarce skill now, and you can only sell what you actually understand: the customer, the pain, and what they would pay to make the pain stop. The centre of gravity of the PM job moves outward. Inward coordination shrinks. The three risks (desirability, viability, feasibility) stay; the discipline for shrinking each one moves from politics to evidence.
 
-**Chapter 2 — The product operating model as your shared context layer.** The operating model comes before the tool. When it is designed well, it produces a typed context layer: a record of what the team has bet on, killed, and learned. That layer is what both humans and agents work from — the reason nobody invents and nobody assumes. Hallucination and assuming are the same failure. The moat is not the model. It is the context.
+**Chapter 2: The product operating model as your shared context layer.** The operating model comes before the tool. When it is designed well, it produces a typed context layer: a record of what the team has bet on, killed, and learned. That layer is what both humans and agents work from: the reason nobody invents and nobody assumes. Hallucination and assuming are the same failure. The moat is not the model. It is the context.
 
-**Chapter 3 — Composition, not headcount.** A product team stops being a fixed ratio of humans. It becomes a composition of humans and specialist agents, sized to the problem, resizing without limit. The T-shape survives; the horizontal bar changes. The organising work moves from designing permanent staff to specifying the problem clearly enough that the right composition assembles around it.
+**Chapter 3: Composition, not headcount.** A product team stops being a fixed ratio of humans. It becomes a composition of humans and specialist agents, sized to the problem, resizing without limit. The T-shape survives; the horizontal bar changes. The organising work moves from designing permanent staff to specifying the problem clearly enough that the right composition assembles around it.
 
-**Chapter 4 — Guardrails to reduce assumptions and hallucinations.** An untested assumption is a hallucination. Guardrails are how you stop both — not warnings, not flags, stops. The gate does not open while the context has a hole. Some agents are built to block, not help. Their identity is separate from the agent that produced the work, and their job is to find the fault.
+**Chapter 4: Guardrails to reduce assumptions and hallucinations.** An untested assumption is a hallucination. Guardrails are how you stop both: not warnings, not flags, stops. The gate does not open while the context has a hole. Some agents are built to block, not help. Their identity is separate from the agent that produced the work, and their job is to find the fault.
 
-**Chapter 5 — Two moments for the humans in the loop.** Humans own the definition at the front and the review at the end. The middle is background. The old PM middle — standups, planning, retros — was coordination overhead defending a constraint that no longer holds. Cut it, do not automate it. Automating the fossil makes it durable.
+**Chapter 5: Two moments for the humans in the loop.** Humans own the definition at the front and the review at the end. The middle is background. The old PM middle (standups, planning, retros) was coordination overhead defending a constraint that no longer holds. Cut it, do not automate it. Automating the fossil makes it durable.
 
-**Chapter 6 — Run it as loops, not projects.** A project is a shape you deliver a thing in. A loop is a shape you run a thing in. Loops have lifecycles: they start in learning, they graduate on evidence, they demote when quality drops. A loop earns its autonomy. It does not inherit it.
+**Chapter 6: Run it as loops, not projects.** A project is a shape you deliver a thing in. A loop is a shape you run a thing in. Loops have lifecycles: they start in learning, they graduate on evidence, they demote when quality drops. A loop earns its autonomy. It does not inherit it.
 
 Each chapter is a claim, an argument, and the anti-pattern it rules out. Read them in order the first time.
 
@@ -78,7 +78,7 @@ It is not a productivity list. Nothing here will make your Monday morning easier
 
 It is not a curation of what other PM thinkers are saying. Cagan, Cohen, Mehta, Torres, Singer, Ries, Fried and Hansson, Traynor, and a handful of others show up in the footnotes because they built the ground I am standing on. But the claims are mine. Cite them where they are cited, and disagree with me where I have gone past them.[^1][^2]
 
-**Maskin ships this playbook as executing infrastructure — signal → shipped outcomes.** The company underneath this book builds a tool for teams that want to run the discipline the chapters describe. The tool is a footer byline on every page. The book is the point.
+**Maskin ships this playbook as executing infrastructure: signal → shipped outcomes.** The company underneath this book builds a tool for teams that want to run the discipline the chapters describe. The tool is a footer byline on every page. The book is the point.
 
 Start with the preface, or jump to chapter one.
 
