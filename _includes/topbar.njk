@@ -5,16 +5,13 @@
     {% for chapter in collections.chapters %}
       {% set isLive = chapter.data.status == "live" %}
       {% set isPreface = chapter.data.kind == "preface" %}
-      {% set isBridge = chapter.data.kind == "bridge" %}
       <li>
         {% if isPreface %}
           <a class="live" href="{{ chapter.url }}">Preface · {{ chapter.data.title }}</a>
-        {% elif isBridge %}
-          <a class="live" href="{{ chapter.url }}">{{ chapter.data.title }}</a>
         {% elif isLive %}
           <a class="live" href="{{ chapter.url }}">{{ chapter.data.order | pad2 }} · {{ chapter.data.title }}</a>
         {% else %}
-          <a class="pending">{{ chapter.data.order | pad2 }} · {{ chapter.data.title }} — soon</a>
+          <a class="pending">{{ chapter.data.order | pad2 }} · {{ chapter.data.title }}: soon</a>
         {% endif %}
       </li>
     {% endfor %}

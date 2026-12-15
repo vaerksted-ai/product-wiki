@@ -2,9 +2,6 @@
 layout: chapter.njk
 title: Maskin implements this playbook
 kind: bridge
-tags: ["chapter"]
-order: 98
-status: live
 deck: Maskin ships this playbook as executing infrastructure.
 description: Maskin is the agentic workspace where this playbook runs. Humans keep the judgment, agents do the closing, and one shared typed object graph makes team memory compound with every bet.
 permalink: /how-maskin-implements-this-playbook/

@@ -51,7 +51,7 @@ Once the unit of committed choice is a first-class node, everything downstream c
 
 ## Agents on top of the context layer, not the context layer on top of agents
 
-Agents are the interface. They are the thing you talk to, the thing that generates first drafts, the thing that runs the [loops](/run-it-as-loops-not-projects/). But they are cast on top of the context layer, not the other way around.
+Agents are the interface. They are the thing you talk to, the thing that generates first drafts, the thing that runs the loops. But they are cast on top of the context layer, not the other way around.
 
 This is the inversion of the RAG-only school, which treats the model plus retrieval as the whole system. Retrieval-augmented generation from an unstructured corpus is fine for question-answering; it is insufficient for accumulated decision-making, because there is no typed schema to reason over. A vector search over three years of docs returns the docs closest to your query, not the bets closest to your problem. Those are different queries with different answers.
 

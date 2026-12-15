@@ -8,16 +8,16 @@ eleventyExcludeFromCollections: true
 
 Source: {{ site.url }}/
 This file holds the full text of every live page on the site, in reading order. Index of pages: {{ site.url }}/llms.txt
-{% for chapter in collections.chapters %}{% if chapter.data.status == "live" %}
+{% for page in collections.sitePages %}
 ---
 
-## {{ chapter.data.title }}
+## {{ page.data.title | safe }}
 
-URL: {{ site.url }}{{ chapter.url }}
-Published: {{ chapter.data.date | isoDate }}{% if chapter.data.updated %}
-Updated: {{ chapter.data.updated | isoDate }}{% endif %}
+URL: {{ site.url }}{{ page.url }}
+{% if page.data.date %}Published: {{ page.data.date | isoDate }}
+{% endif %}{% if page.data.updated %}Updated: {{ page.data.updated | isoDate }}
+{% endif %}
+{{ page.data.deck or page.data.description | safe }}
 
-{{ chapter.data.deck or chapter.data.description }}
-
-{{ chapter.templateContent | htmlToText }}
-{% endif %}{% endfor %}
+{{ page.templateContent | htmlToText | safe }}
+{% endfor %}

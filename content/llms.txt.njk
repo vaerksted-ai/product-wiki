@@ -12,15 +12,15 @@ Full text of every page in one file: {{ site.url }}/llms-full.txt
 
 ## Preface
 
-{% for chapter in collections.chapters %}{% if chapter.data.kind == "preface" %}- [{{ chapter.data.title }}]({{ site.url }}{{ chapter.url }}): {{ chapter.data.deck or chapter.data.description }}
+{% for chapter in collections.chapters %}{% if chapter.data.kind == "preface" %}- [{{ chapter.data.title | safe }}]({{ site.url }}{{ chapter.url }}): {{ chapter.data.deck or chapter.data.description | safe }}
 {% endif %}{% endfor %}
 ## Chapters
 
-{% for chapter in collections.chapters %}{% if chapter.data.status == "live" and chapter.data.kind != "preface" and chapter.data.kind != "bridge" %}- [{{ chapter.data.title }}]({{ site.url }}{{ chapter.url }}): {{ chapter.data.deck or chapter.data.description }}
+{% for chapter in collections.chapters %}{% if chapter.data.status == "live" and chapter.data.kind != "preface" and chapter.data.kind != "bridge" %}- [{{ chapter.data.title | safe }}]({{ site.url }}{{ chapter.url }}): {{ chapter.data.deck or chapter.data.description | safe }}
 {% endif %}{% endfor %}
 ## Maskin
 
-{% for chapter in collections.chapters %}{% if chapter.data.kind == "bridge" %}- [{{ chapter.data.title }}]({{ site.url }}{{ chapter.url }}): {{ chapter.data.deck or chapter.data.description }}
+{% for page in collections.all %}{% if page.data.kind == "bridge" %}- [{{ page.data.title | safe }}]({{ site.url }}{{ page.url }}): {{ page.data.deck or page.data.description | safe }}
 {% endif %}{% endfor %}
 ## Start here
 

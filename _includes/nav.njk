@@ -5,11 +5,11 @@
   {% for chapter in collections.chapters %}
     {% set isLive = chapter.data.status == "live" %}
     {% set isCurrent = page.url and (page.url == chapter.url) %}
-    {% set isUnnumbered = chapter.data.kind == "preface" or chapter.data.kind == "bridge" %}
+    {% set isPreface = chapter.data.kind == "preface" %}
     {% set classes = "" %}
     {% if isCurrent %}{% set classes = "current" %}{% endif %}
     {% if not isLive %}{% set classes = (classes + " pending") | trim %}{% endif %}
-    {% if isUnnumbered %}{% set classes = (classes + " unnumbered") | trim %}{% endif %}
+    {% if isPreface %}{% set classes = (classes + " unnumbered") | trim %}{% endif %}
     <li{% if classes %} class="{{ classes }}"{% endif %}>
       {% if isLive %}
         <a href="{{ chapter.url }}">{{ chapter.data.title }}</a>

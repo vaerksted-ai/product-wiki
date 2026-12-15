@@ -102,4 +102,4 @@ Everything downstream of that follows.
 - **Heritage (pre-AI):** The Mom Test (Rob Fitzpatrick, 2013) on named-buyer discipline. Steve Blank's customer development. Eric Ries's build-measure-learn. The core insight, sell the pain not the pill, is older than the transition; the AI era makes it load-bearing where it used to be optional.
 - **Neighbour (2026):** Ben Frazier's "proof of demand" writing on AI-era product discovery. Kajsa Körfgen on operational execution in AI-native teams.
 - **Opposing view:** Marty Cagan's "AI productivity paradox" — the argument that AI amplifies the inward PM stack (docs, alignment, coordination) rather than dissolving it. This chapter's claim is the opposite: amplifying the fossil is not the move.
-- **Load-bearing to the rest of the site:** [Ch2](/product-operating-model/) operationalises this chapter. Ch1 names the what; Ch2 names the how.
+- **Load-bearing to the rest of the site:** Ch2 operationalises this chapter. Ch1 names the what; Ch2 names the how.
