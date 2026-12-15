@@ -79,4 +79,4 @@ The team is a verb, not a noun. It exists for the duration of the problem.
 - **Inverting.** The persistent-cross-functional-team orthodoxy, right when coordination between humans was the load-bearing constraint, wrong when coordination is cheap. Inverted here: the persistent team was a solution to a coordination problem, not a first principle.
 - **Rejecting outright.** Fixed org charts as the substrate of work. Persistent squad names that outlive the work. Roadmapping-as-headcount-planning. "Who owns X" as a permanent question.
 - **Adjacent reading.** McChrystal, Team of Teams. Frederic Laloux, Reinventing Organizations. Ravi Mehta on multi-agent orchestration inside product teams.
-- **Load-bearing to the rest of the site.** Ch2 is what composition reads from. Ch5 explains the asymmetry, humans direct and agents detect, that makes cross-composition collaboration coherent.
+- **Load-bearing to the rest of the site.** [Ch2](/product-operating-model/) is what composition reads from. Ch5 explains the asymmetry, humans direct and agents detect, that makes cross-composition collaboration coherent.

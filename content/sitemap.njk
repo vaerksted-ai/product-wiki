@@ -9,8 +9,8 @@ eleventyExcludeFromCollections: true
 {%- if item.url and item.url != "/404.html" and "noindex" not in robots %}
   <url>
     <loc>{{ site.url }}{{ item.url }}</loc>
-{%- if item.data.date %}
-    <lastmod>{{ item.data.date | isoDate }}</lastmod>
+{%- if item.data.updated or item.data.date %}
+    <lastmod>{{ (item.data.updated or item.data.date) | isoDate }}</lastmod>
 {%- endif %}
   </url>
 {%- endif %}

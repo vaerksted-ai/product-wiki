@@ -6,6 +6,7 @@ slug: product-operating-model
 status: live
 author: Sebastian Krumhausen
 date: 2026-09-16
+updated: 2026-12-15
 ---
 
 ## Start with the operating model, not the tool
@@ -50,7 +51,7 @@ Once the unit of committed choice is a first-class node, everything downstream c
 
 ## Agents on top of the context layer, not the context layer on top of agents
 
-Agents are the interface. They are the thing you talk to, the thing that generates first drafts, the thing that runs the loops. But they are cast on top of the context layer, not the other way around.
+Agents are the interface. They are the thing you talk to, the thing that generates first drafts, the thing that runs the [loops](/run-it-as-loops-not-projects/). But they are cast on top of the context layer, not the other way around.
 
 This is the inversion of the RAG-only school, which treats the model plus retrieval as the whole system. Retrieval-augmented generation from an unstructured corpus is fine for question-answering; it is insufficient for accumulated decision-making, because there is no typed schema to reason over. A vector search over three years of docs returns the docs closest to your query, not the bets closest to your problem. Those are different queries with different answers.
 
@@ -97,17 +98,17 @@ Inside Maskin we call a loop like this a flow. The rest of this site says loop.
 
 The primitives assemble into a shape any team that has run continuous discovery will recognise, but the ownership moves.
 
-Business context lives in the wiki the operating model produces — a living record of what the team has bet on, killed, and learned, read by every human and every agent before they answer. Not a page written once and left to rot. Not a pile of pages with untyped links either. The wiki is what the accumulated evidence looks like when every item has a type and every link says what it is, rather than prose someone has to remember to update.
+Business context lives in the wiki the operating model produces: a living record of what the team has bet on, killed, and learned, read by every human and every agent before they answer. Not a page written once and left to rot. Not a pile of pages with untyped links either. The wiki is what the accumulated evidence looks like when every item has a type and every link says what it is, rather than prose someone has to remember to update.
 
-Observations enter as insights. An insight is a typed observation with evidence attached — a customer said this, the funnel did this, the win-loss log said that. Insights accumulate. When enough of them cluster on the same shape of problem, the operating model has an opportunity.
+Observations enter as insights. An insight is a typed observation with evidence attached: a customer said this, the funnel did this, the win-loss log said that. Insights accumulate. When enough of them cluster on the same shape of problem, the operating model has an opportunity.
 
-The opportunity is not its own object. It is a bet before it is a bet — the earliest state a bet takes, when the problem is named and the evidence is still being weighed. Giving opportunity its own artefact would fork it from the thing it becomes, so the team ends up maintaining a discovery document and a delivery document for one call. Instead the bet opens as the opportunity and graduates to shape when it earns it. Same object, earlier status. A whiteboard photographed at an offsite is still replaced — but by a bet, not a brief.
+The opportunity is not its own object. It is a bet before it is a bet: the earliest state a bet takes, when the problem is named and the evidence is still being weighed. Giving opportunity its own artefact would fork it from the thing it becomes, so the team ends up maintaining a discovery document and a delivery document for one call. Instead the bet opens as the opportunity and graduates to shape when it earns it. Same object, earlier status. A whiteboard photographed at an offsite is still replaced, but by a bet, not a brief.
 
 The team ranks bets against other bets, argues with them, weighs them against the evidence strength attached to them, promotes or parks them. The opportunity does not get its own ranking ritual; it is a bet the team has not yet committed resources to.
 
 When an opportunity earns the right to shape, the team enumerates candidate solutions. Not one. Multiple. Each one a sketch with an approach and a cost, sitting side by side so the chosen solution ships against its rejected alternatives, not against a blank page. The chosen candidate becomes the shape of the bet.
 
-Then real work commits. Here the operating model earns its keep: the tasks the bet decomposes into go, primarily, to specialist agents. Humans do not manage a Jira board of subtasks. They own the definition and the review — the opportunity at the front, the outcome at the end. Task management, the ceremony that ate the last era's PM week, has no place in this loop because there is no scarce human specialist to synchronise. Agents pick up tasks, escalate when they need direction, and file outcomes back into the graph.
+Then real work commits. Here the operating model earns its keep: the tasks the bet decomposes into go, primarily, to specialist agents. Humans do not manage a Jira board of subtasks. They own the definition and the review: the opportunity at the front, the outcome at the end. Task management, the ceremony that ate the last era's PM week, has no place in this loop because there is no scarce human specialist to synchronise. Agents pick up tasks, escalate when they need direction, and file outcomes back into the graph.
 
 Every outcome, won or lost, writes back into the wiki as evidence the next opportunity inherits. Not on a schedule. Not because a quarter ended. Continuously, by construction.
 
@@ -137,4 +138,4 @@ That is what the moat feels like from the inside. Not a feature. Not a screen. A
 - **Inverting.** The RAG-only school: retrieval-augmented generation from unstructured corpora treats the model plus retrieval as the whole system; this chapter inverts by asserting the typed work-graph is the substrate and the model is the interface.
 - **Rejecting outright.** The ticket-graph (Jira epic to story to subtask). The untyped doc-graph (wiki trees, backlinks and tags with no types). "The AI is the moat" positioning.
 - **Adjacent reading.** Foundation Capital, Context Graphs (Dec 2025). Modern Relay, Branchable Operational Graph (May 2026). Forrester, Build Meaning Before Machines (Evelson, Jun 2026). Ravi Mehta on multiplayer AI and shared team-level context.
-- **Load-bearing to the rest of the site.** Ch5 uses the context layer as the state autonomous loops read from and write back into. Ch6 uses it as the shared substrate that keeps human direction and agent detection coherent over time.
+- **Load-bearing to the rest of the site.** [Ch5](/two-moments/) uses the context layer as the state autonomous loops read from and write back into. [Ch6](/run-it-as-loops-not-projects/) uses it as the shared substrate that keeps human direction and agent detection coherent over time.
